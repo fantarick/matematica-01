@@ -1,0 +1,21 @@
+# Traiettoria pilota 2026–2028
+
+Il calendario è indicativo e condizionato ai prerequisiti effettivamente svolti. L'allenamento si integra nella didattica ordinaria con attività periodiche, non con un programma parallelo.
+
+| Periodo | Fase | Obiettivo |
+|---|---|---|
+| Dicembre 2026 – febbraio 2027 | Fondamenti | Comprensione delle consegne, algebra, funzioni note, strategie e parametri |
+| Marzo – giugno 2027 | Integrazione | Geometria, modellizzazione, dimostrazioni e quesiti cumulativi |
+| Settembre 2027 – febbraio 2028 | Progressione | Richiamo dei fondamenti; nuovi strumenti di analisi dopo lo svolgimento |
+| Marzo – giugno 2028 | Sintesi | Problemi articolati, simulazioni e consolidamento in funzione delle indicazioni d'esame |
+
+Revisione periodica sulla base delle difficoltà emerse e del programma realmente affrontato. Le schede pubbliche vengono aggiornate progressivamente; le verifiche effettive e le soluzioni vengono pubblicate soltanto dopo autorizzazione.
+
+## Checkpoint del progetto digitale
+
+- [x] Definire manifesto, architettura e regole di pubblicazione.
+- [x] Predisporre portale statico, catalogo e primo materiale aperto.
+- [ ] Consolidare i materiali per nuclei tematici con prerequisiti verificati.
+- [ ] Aggiungere prove effettivamente somministrate quando autorizzate.
+- [ ] Rivedere al termine della quarta e all'avvio della quinta.
+- [ ] Collegare il progetto alla sezione Didattica del sito personale in una fase successiva.

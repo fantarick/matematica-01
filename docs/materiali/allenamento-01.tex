@@ -1,0 +1,39 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[italian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{parskip}
+\begin{document}
+{\LARGE\bfseries Matematica 01}\\
+Dal liceo scientifico all'università
+\section*{M01-ALL-001 — Funzioni e ragionamento}
+\textbf{Esercitazione aperta, triennio.} Tempo indicativo: 30--40 minuti.\\
+\textbf{Prerequisiti:} equazioni e disequazioni di primo e secondo grado, parabola, proprietà d'ordine dei reali.\\
+\textbf{Obiettivi:} collegare algebra e geometria, scegliere strategie, motivare risultati.
+\subsection*{1. Proprietà di una parabola}
+Sia $f(x)=(x-1)^2-4$.
+\begin{enumerate}
+\item Determina vertice, intersezioni con gli assi e segno.
+\item Stabilisci per quali valori di $m\in\mathbb{R}$ la retta $y=m$ interseca il grafico in due punti distinti, uno solo o nessuno.
+\item Spiega perché il minimo della funzione è $-4$, senza usare derivate.
+\end{enumerate}
+\subsection*{2. Un parametro, più casi}
+Considera la famiglia di rette $y=kx+2$ e la parabola $y=x^2+3$. Trova i valori reali di $k$ per cui le curve si incontrano in due punti distinti, sono tangenti o non si incontrano.
+\subsection*{3. Dimostrare e confutare}
+Per ogni numero reale $x$, qualcuno sostiene che $x^2\geq x$. Decidi se l'affermazione è vera. Individua l'insieme in cui è vera e giustifica il risultato.
+\newpage
+\section*{Soluzioni commentate}
+\subsection*{1. Proprietà di una parabola}
+La forma del quadrato mostra il vertice $V(1,-4)$ e la simmetria rispetto alla retta $x=1$. Gli zeri sono $x=-1$ e $x=3$; l'intersezione con l'asse $y$ è $(0,-3)$. Il segno è positivo per $x<-1$ o $x>3$, negativo fra gli zeri, nullo agli estremi.
+L'equazione $(x-1)^2=m+4$ ha due soluzioni se $m>-4$, una se $m=-4$, nessuna se $m<-4$. Il quadrato è non negativo e si annulla per $x=1$; quindi il minimo è $-4$.
+\subsection*{2. Un parametro, più casi}
+Le ascisse di intersezione soddisfano $x^2-kx+1=0$. Il discriminante è $\Delta=k^2-4$. Due intersezioni se $|k|>2$, tangenza se $|k|=2$, nessuna se $|k|<2$. Nei casi di tangenza l'intersezione è doppia, con $x=\dfrac{k}{2}$: i punti sono $(1,4)$ oppure $(-1,4)$.
+\subsection*{3. Dimostrare e confutare}
+L'affermazione è falsa: $x=\dfrac{1}{2}$ fornisce $\dfrac{1}{4}<\dfrac{1}{2}$. La disequazione equivale a $x(x-1)\geq0$. Il prodotto è non negativo se entrambi i fattori sono non positivi ($x\leq0$) o entrambi non negativi ($x\geq1$). L'insieme cercato è $(-\infty,0]\cup[1,+\infty)$. Il controesempio confuta l'affermazione universale; lo studio del segno descrive tutti i casi.
+\subsection*{Autovalutazione}
+Hai individuato dati e vincoli? Hai scelto una strategia pertinente? Hai controllato i calcoli e motivato i passaggi? Se una risposta è no, riprendi quel quesito prima di proseguire.
+\vfill
+\small Matematica 01 — materiale originale di allenamento, non una prova somministrata.
+\end{document}

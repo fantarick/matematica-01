@@ -1,0 +1,14 @@
+{
+  "id": "M01-ALL-NNN",
+  "titolo": "Titolo",
+  "tipo": "esercitazione",
+  "livello": "triennio",
+  "prerequisiti": ["Specificare i prerequisiti già trattati"],
+  "competenze": ["Specificare evidenze osservabili"],
+  "tempo_min": 30,
+  "fonte": "originale",
+  "stato": "pubblico",
+  "html": "materiali/esempio.html",
+  "tex": "materiali/esempio.tex",
+  "pdf": "materiali/esempio.pdf"
+}

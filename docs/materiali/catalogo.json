@@ -1,0 +1,17 @@
+[
+  {
+    "id": "M01-ALL-001",
+    "titolo": "Funzioni e ragionamento",
+    "tipo": "esercitazione",
+    "livello": "triennio",
+    "prerequisiti": ["Equazioni e disequazioni di primo e secondo grado", "Parabola", "Proprietà d'ordine dei reali"],
+    "competenze": ["Pensiero funzionale", "Padronanza algebrica", "Rigore logico"],
+    "tempo_min": 35,
+    "fonte": "Materiale originale",
+    "stato": "pubblico",
+    "html": "materiali/allenamento-01.html",
+    "tex": "materiali/allenamento-01.tex",
+    "pdf": "materiali/allenamento-01.pdf",
+    "pdf_provenienza": "stampa della scheda web"
+  }
+]
