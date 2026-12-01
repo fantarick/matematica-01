@@ -42,3 +42,33 @@ for item in catalog:
     assert (DOCS/item['pdf']).read_bytes().startswith(b'%PDF')
 assert (DOCS/'.nojekyll').is_file()
 print(f'OK: {len(pages)} pagine HTML, {sum(len(p.links) for p in pages.values())} link verificati, {len(catalog)} materiali.')
+
+# Verifica dei metadati del corpus (non dipende dai PDF esterni).
+import csv, re
+def read_csv(name):
+    with (DOCS/'corpus'/name).open(encoding='utf-8', newline='') as f:
+        return list(csv.DictReader(f))
+corpus=read_csv('indice.csv'); manifest=read_csv('manifest.csv')
+taxonomy=read_csv('tassonomia.csv'); units=read_csv('unita-pilota.csv')
+by_id={x['id']:x for x in corpus}; assert len(by_id)==len(corpus)
+by_file={x['file']:x for x in manifest}; assert len(by_file)==len(manifest)
+assert len({x['id'] for x in manifest})==len(manifest)
+for x in manifest:
+    assert x['status']=='scaricato' and int(x['pages'])>0 and int(x['bytes'])>0
+    assert re.fullmatch(r'[0-9a-f]{64}',x['sha256']) and urlsplit(x['url']).scheme=='https'
+for x in corpus:
+    assert x['kind'] in {'prova','simulazione','documento_locale'}
+    assert urlsplit(x['url']).scheme=='https' and 1924<=int(x['year'])<=2026
+    assert x['sha256']==by_file[x['local_file']]['sha256']
+    if x['id'].startswith('H-'):
+        assert x['section'] and x['url'].endswith('#page='+str(int(x['printed_page'])+28))
+        assert int(x['printed_page'])+28<=int(by_file[x['local_file']]['pages'])
+    elif x['kind']=='documento_locale':
+        assert x['year']=='2022'
+    assert x['status'] in {'pdf_scaricato_validato','indicizzata_in_pdf_scaricato'}
+codes={x['code'] for x in taxonomy}; assert len(codes)==len(taxonomy)
+assert len({u['id'] for u in units})==len(units)
+for u in units:
+    assert u['exam'] in by_id and u['id']==u['exam']+'-'+u['unit']
+    assert u['phase'] in {'E','M','A'} and set(u['tags'].split(';'))<=codes and u['summary'] and u['entry']
+print(f'OK corpus: {len(corpus)} voci, {len(manifest)} PDF nel manifest, {len(taxonomy)} famiglie, {len(units)} unità codificate.')

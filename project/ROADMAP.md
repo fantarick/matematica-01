@@ -15,6 +15,8 @@ Revisione periodica sulla base delle difficoltà emerse e del programma realment
 
 - [x] Definire manifesto, architettura e regole di pubblicazione.
 - [x] Predisporre portale statico, catalogo e primo materiale aperto.
+- [x] Reperire il corpus storico e tracce recenti; prima tassonomia e pilot 2023–2026 ([metodo](CORPUS.md)).
+- [ ] Completare revisione, deduplicazione, codifica del corpus e confronto per epoca/sessione.
 - [ ] Consolidare i materiali per nuclei tematici con prerequisiti verificati.
 - [ ] Aggiungere prove effettivamente somministrate quando autorizzate.
 - [ ] Rivedere al termine della quarta e all'avvio della quinta.
