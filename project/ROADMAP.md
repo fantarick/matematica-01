@@ -16,7 +16,9 @@ Revisione periodica sulla base delle difficoltà emerse e del programma realment
 - [x] Definire manifesto, architettura e regole di pubblicazione.
 - [x] Predisporre portale statico, catalogo e primo materiale aperto.
 - [x] Reperire il corpus storico e tracce recenti; prima tassonomia e pilot 2023–2026 ([metodo](CORPUS.md)).
-- [ ] Completare revisione, deduplicazione, codifica del corpus e confronto per epoca/sessione.
+- [x] Codificare le 12 sessioni nazionali 2023–2026 (192 unità) e costruire la [matrice delle competenze](MATRICE_COMPETENZE.md).
+- [ ] Revisione delle classificazioni e delle vie elementari, deduplicazione, ampliamento storico e confronto per epoche omogenee.
+- [ ] Confrontare i nuclei trasferibili con prerequisiti e sillabi pubblici di Analisi I; verificare i prerequisiti svolti in quarta e progettare attività diagnostiche.
 - [ ] Consolidare i materiali per nuclei tematici con prerequisiti verificati.
 - [ ] Aggiungere prove effettivamente somministrate quando autorizzate.
 - [ ] Rivedere al termine della quarta e all'avvio della quinta.

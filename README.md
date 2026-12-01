@@ -10,6 +10,7 @@ Matematica 01 è un'iniziativa didattica personale di Riccardo Carli. L'obiettiv
 - [Metodo e finalità](project/METODOLOGIA.md)
 - [Traiettoria 2026–2028](project/ROADMAP.md)
 - [Corpus storico delle tracce e tassonomia](project/CORPUS.md)
+- [Matrice delle competenze 2023–2026](docs/corpus/competenze.html) · [lettura didattica](project/MATRICE_COMPETENZE.md)
 - [Catalogo dei materiali](docs/materiali/index.html)
 - [Regole di pubblicazione](project/PUBBLICAZIONE.md)
 - [Contribuire](CONTRIBUTING.md)
@@ -17,7 +18,7 @@ Matematica 01 è un'iniziativa didattica personale di Riccardo Carli. L'obiettiv
 ## Struttura
 
 - `docs/`: sito statico GitHub Pages, esclusivamente materiali destinati al pubblico.
-- `docs/corpus/`: indice documentale, manifest e prima codifica delle tracce pubbliche.
+- `docs/corpus/`: indice documentale, manifest, codifica e matrice delle tracce pubbliche.
 - `project/`: metodologia, roadmap e contratti operativi.
 - `templates/`: modelli generici, privi di consegne riservate.
 - `scripts/`: controlli di integrità.

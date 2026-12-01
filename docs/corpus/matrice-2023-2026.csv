@@ -1,0 +1,381 @@
+gruppo,strato,codice,famiglia,n_unita,n_presenze,percentuale,n_unita_E,n_unita_M,n_unita_A,n_presenze_E,n_presenze_M,n_presenze_A
+totale,2023-2026,ALG,Algebra,192,68,35.42,60,57,75,24,28,16
+totale,2023-2026,PAR,Parametri,192,73,38.02,60,57,75,7,31,35
+totale,2023-2026,FUN,Proprietà delle funzioni,192,51,26.56,60,57,75,5,29,17
+totale,2023-2026,GRA,Rappresentazioni,192,60,31.25,60,57,75,4,30,26
+totale,2023-2026,INV,Inversione e composizione,192,7,3.65,60,57,75,1,5,1
+totale,2023-2026,GEP,Geometria piana,192,29,15.10,60,57,75,19,7,3
+totale,2023-2026,CON,Geometria analitica e coniche,192,46,23.96,60,57,75,18,16,12
+totale,2023-2026,SPZ,Geometria nello spazio,192,16,8.33,60,57,75,12,3,1
+totale,2023-2026,TRI,Trigonometria,192,14,7.29,60,57,75,6,3,5
+totale,2023-2026,EXP,Esponenziali e logaritmi,192,44,22.92,60,57,75,5,15,24
+totale,2023-2026,PRO,Probabilità,192,14,7.29,60,57,75,13,1,0
+totale,2023-2026,COM,Combinatoria,192,18,9.38,60,57,75,17,1,0
+totale,2023-2026,STA,Statistica e dati,192,1,0.52,60,57,75,1,0,0
+totale,2023-2026,MOD,Modellizzazione,192,22,11.46,60,57,75,5,8,9
+totale,2023-2026,LIM,Limiti e continuità,192,42,21.88,60,57,75,0,19,23
+totale,2023-2026,DER,Calcolo differenziale,192,97,50.52,60,57,75,0,41,56
+totale,2023-2026,OTT,Ottimizzazione,192,19,9.90,60,57,75,5,7,7
+totale,2023-2026,INT,Calcolo integrale,192,41,21.35,60,57,75,0,8,33
+totale,2023-2026,RIG,Ragionamento e prova,192,53,27.60,60,57,75,27,11,15
+anno,2023,ALG,Algebra,48,13,27.08,10,18,20,2,7,4
+anno,2023,PAR,Parametri,48,17,35.42,10,18,20,0,8,9
+anno,2023,FUN,Proprietà delle funzioni,48,12,25.00,10,18,20,0,8,4
+anno,2023,GRA,Rappresentazioni,48,15,31.25,10,18,20,0,9,6
+anno,2023,INV,Inversione e composizione,48,2,4.17,10,18,20,1,1,0
+anno,2023,GEP,Geometria piana,48,6,12.50,10,18,20,3,3,0
+anno,2023,CON,Geometria analitica e coniche,48,12,25.00,10,18,20,3,6,3
+anno,2023,SPZ,Geometria nello spazio,48,6,12.50,10,18,20,3,3,0
+anno,2023,TRI,Trigonometria,48,1,2.08,10,18,20,0,0,1
+anno,2023,EXP,Esponenziali e logaritmi,48,7,14.58,10,18,20,1,2,4
+anno,2023,PRO,Probabilità,48,3,6.25,10,18,20,3,0,0
+anno,2023,COM,Combinatoria,48,2,4.17,10,18,20,2,0,0
+anno,2023,STA,Statistica e dati,48,0,0.00,10,18,20,0,0,0
+anno,2023,MOD,Modellizzazione,48,3,6.25,10,18,20,0,2,1
+anno,2023,LIM,Limiti e continuità,48,11,22.92,10,18,20,0,4,7
+anno,2023,DER,Calcolo differenziale,48,27,56.25,10,18,20,0,12,15
+anno,2023,OTT,Ottimizzazione,48,5,10.42,10,18,20,0,3,2
+anno,2023,INT,Calcolo integrale,48,13,27.08,10,18,20,0,4,9
+anno,2023,RIG,Ragionamento e prova,48,14,29.17,10,18,20,4,4,6
+anno,2024,ALG,Algebra,48,20,41.67,17,11,20,9,6,5
+anno,2024,PAR,Parametri,48,20,41.67,17,11,20,4,8,8
+anno,2024,FUN,Proprietà delle funzioni,48,12,25.00,17,11,20,2,5,5
+anno,2024,GRA,Rappresentazioni,48,15,31.25,17,11,20,4,6,5
+anno,2024,INV,Inversione e composizione,48,1,2.08,17,11,20,0,1,0
+anno,2024,GEP,Geometria piana,48,9,18.75,17,11,20,7,1,1
+anno,2024,CON,Geometria analitica e coniche,48,10,20.83,17,11,20,6,1,3
+anno,2024,SPZ,Geometria nello spazio,48,3,6.25,17,11,20,3,0,0
+anno,2024,TRI,Trigonometria,48,4,8.33,17,11,20,2,0,2
+anno,2024,EXP,Esponenziali e logaritmi,48,8,16.67,17,11,20,1,3,4
+anno,2024,PRO,Probabilità,48,4,8.33,17,11,20,3,1,0
+anno,2024,COM,Combinatoria,48,4,8.33,17,11,20,3,1,0
+anno,2024,STA,Statistica e dati,48,0,0.00,17,11,20,0,0,0
+anno,2024,MOD,Modellizzazione,48,4,8.33,17,11,20,2,0,2
+anno,2024,LIM,Limiti e continuità,48,10,20.83,17,11,20,0,3,7
+anno,2024,DER,Calcolo differenziale,48,21,43.75,17,11,20,0,5,16
+anno,2024,OTT,Ottimizzazione,48,3,6.25,17,11,20,1,1,1
+anno,2024,INT,Calcolo integrale,48,11,22.92,17,11,20,0,2,9
+anno,2024,RIG,Ragionamento e prova,48,17,35.42,17,11,20,11,2,4
+anno,2025,ALG,Algebra,48,19,39.58,18,12,18,8,5,6
+anno,2025,PAR,Parametri,48,19,39.58,18,12,18,2,6,11
+anno,2025,FUN,Proprietà delle funzioni,48,14,29.17,18,12,18,2,8,4
+anno,2025,GRA,Rappresentazioni,48,17,35.42,18,12,18,0,8,9
+anno,2025,INV,Inversione e composizione,48,3,6.25,18,12,18,0,2,1
+anno,2025,GEP,Geometria piana,48,8,16.67,18,12,18,5,2,1
+anno,2025,CON,Geometria analitica e coniche,48,13,27.08,18,12,18,6,5,2
+anno,2025,SPZ,Geometria nello spazio,48,3,6.25,18,12,18,3,0,0
+anno,2025,TRI,Trigonometria,48,6,12.50,18,12,18,3,1,2
+anno,2025,EXP,Esponenziali e logaritmi,48,14,29.17,18,12,18,1,5,8
+anno,2025,PRO,Probabilità,48,3,6.25,18,12,18,3,0,0
+anno,2025,COM,Combinatoria,48,6,12.50,18,12,18,6,0,0
+anno,2025,STA,Statistica e dati,48,0,0.00,18,12,18,0,0,0
+anno,2025,MOD,Modellizzazione,48,3,6.25,18,12,18,0,2,1
+anno,2025,LIM,Limiti e continuità,48,9,18.75,18,12,18,0,3,6
+anno,2025,DER,Calcolo differenziale,48,24,50.00,18,12,18,0,12,12
+anno,2025,OTT,Ottimizzazione,48,6,12.50,18,12,18,3,2,1
+anno,2025,INT,Calcolo integrale,48,9,18.75,18,12,18,0,0,9
+anno,2025,RIG,Ragionamento e prova,48,9,18.75,18,12,18,7,1,1
+anno,2026,ALG,Algebra,48,16,33.33,15,16,17,5,10,1
+anno,2026,PAR,Parametri,48,17,35.42,15,16,17,1,9,7
+anno,2026,FUN,Proprietà delle funzioni,48,13,27.08,15,16,17,1,8,4
+anno,2026,GRA,Rappresentazioni,48,13,27.08,15,16,17,0,7,6
+anno,2026,INV,Inversione e composizione,48,1,2.08,15,16,17,0,1,0
+anno,2026,GEP,Geometria piana,48,6,12.50,15,16,17,4,1,1
+anno,2026,CON,Geometria analitica e coniche,48,11,22.92,15,16,17,3,4,4
+anno,2026,SPZ,Geometria nello spazio,48,4,8.33,15,16,17,3,0,1
+anno,2026,TRI,Trigonometria,48,3,6.25,15,16,17,1,2,0
+anno,2026,EXP,Esponenziali e logaritmi,48,15,31.25,15,16,17,2,5,8
+anno,2026,PRO,Probabilità,48,4,8.33,15,16,17,4,0,0
+anno,2026,COM,Combinatoria,48,6,12.50,15,16,17,6,0,0
+anno,2026,STA,Statistica e dati,48,1,2.08,15,16,17,1,0,0
+anno,2026,MOD,Modellizzazione,48,12,25.00,15,16,17,3,4,5
+anno,2026,LIM,Limiti e continuità,48,12,25.00,15,16,17,0,9,3
+anno,2026,DER,Calcolo differenziale,48,25,52.08,15,16,17,0,12,13
+anno,2026,OTT,Ottimizzazione,48,5,10.42,15,16,17,1,1,3
+anno,2026,INT,Calcolo integrale,48,8,16.67,15,16,17,0,2,6
+anno,2026,RIG,Ragionamento e prova,48,13,27.08,15,16,17,5,4,4
+sessione,ORD,ALG,Algebra,64,18,28.12,19,22,23,7,10,1
+sessione,ORD,PAR,Parametri,64,26,40.62,19,22,23,2,13,11
+sessione,ORD,FUN,Proprietà delle funzioni,64,15,23.44,19,22,23,1,10,4
+sessione,ORD,GRA,Rappresentazioni,64,22,34.38,19,22,23,1,13,8
+sessione,ORD,INV,Inversione e composizione,64,2,3.12,19,22,23,0,2,0
+sessione,ORD,GEP,Geometria piana,64,9,14.06,19,22,23,6,1,2
+sessione,ORD,CON,Geometria analitica e coniche,64,18,28.12,19,22,23,6,8,4
+sessione,ORD,SPZ,Geometria nello spazio,64,6,9.38,19,22,23,4,1,1
+sessione,ORD,TRI,Trigonometria,64,8,12.50,19,22,23,2,2,4
+sessione,ORD,EXP,Esponenziali e logaritmi,64,6,9.38,19,22,23,1,4,1
+sessione,ORD,PRO,Probabilità,64,4,6.25,19,22,23,3,1,0
+sessione,ORD,COM,Combinatoria,64,5,7.81,19,22,23,4,1,0
+sessione,ORD,STA,Statistica e dati,64,1,1.56,19,22,23,1,0,0
+sessione,ORD,MOD,Modellizzazione,64,7,10.94,19,22,23,4,2,1
+sessione,ORD,LIM,Limiti e continuità,64,14,21.88,19,22,23,0,7,7
+sessione,ORD,DER,Calcolo differenziale,64,34,53.12,19,22,23,0,17,17
+sessione,ORD,OTT,Ottimizzazione,64,6,9.38,19,22,23,2,3,1
+sessione,ORD,INT,Calcolo integrale,64,12,18.75,19,22,23,0,0,12
+sessione,ORD,RIG,Ragionamento e prova,64,18,28.12,19,22,23,8,3,7
+sessione,SUP,ALG,Algebra,64,25,39.06,21,20,23,8,11,6
+sessione,SUP,PAR,Parametri,64,26,40.62,21,20,23,3,13,10
+sessione,SUP,FUN,Proprietà delle funzioni,64,17,26.56,21,20,23,2,11,4
+sessione,SUP,GRA,Rappresentazioni,64,20,31.25,21,20,23,2,10,8
+sessione,SUP,INV,Inversione e composizione,64,2,3.12,21,20,23,0,1,1
+sessione,SUP,GEP,Geometria piana,64,10,15.62,21,20,23,7,2,1
+sessione,SUP,CON,Geometria analitica e coniche,64,16,25.00,21,20,23,6,6,4
+sessione,SUP,SPZ,Geometria nello spazio,64,5,7.81,21,20,23,4,1,0
+sessione,SUP,TRI,Trigonometria,64,5,7.81,21,20,23,3,1,1
+sessione,SUP,EXP,Esponenziali e logaritmi,64,19,29.69,21,20,23,2,6,11
+sessione,SUP,PRO,Probabilità,64,6,9.38,21,20,23,6,0,0
+sessione,SUP,COM,Combinatoria,64,7,10.94,21,20,23,7,0,0
+sessione,SUP,STA,Statistica e dati,64,0,0.00,21,20,23,0,0,0
+sessione,SUP,MOD,Modellizzazione,64,6,9.38,21,20,23,0,3,3
+sessione,SUP,LIM,Limiti e continuità,64,13,20.31,21,20,23,0,6,7
+sessione,SUP,DER,Calcolo differenziale,64,31,48.44,21,20,23,0,16,15
+sessione,SUP,OTT,Ottimizzazione,64,5,7.81,21,20,23,1,2,2
+sessione,SUP,INT,Calcolo integrale,64,14,21.88,21,20,23,0,3,11
+sessione,SUP,RIG,Ragionamento e prova,64,19,29.69,21,20,23,11,5,3
+sessione,STR,ALG,Algebra,64,25,39.06,20,15,29,9,7,9
+sessione,STR,PAR,Parametri,64,21,32.81,20,15,29,2,5,14
+sessione,STR,FUN,Proprietà delle funzioni,64,19,29.69,20,15,29,2,8,9
+sessione,STR,GRA,Rappresentazioni,64,18,28.12,20,15,29,1,7,10
+sessione,STR,INV,Inversione e composizione,64,3,4.69,20,15,29,1,2,0
+sessione,STR,GEP,Geometria piana,64,10,15.62,20,15,29,6,4,0
+sessione,STR,CON,Geometria analitica e coniche,64,12,18.75,20,15,29,6,2,4
+sessione,STR,SPZ,Geometria nello spazio,64,5,7.81,20,15,29,4,1,0
+sessione,STR,TRI,Trigonometria,64,1,1.56,20,15,29,1,0,0
+sessione,STR,EXP,Esponenziali e logaritmi,64,19,29.69,20,15,29,2,5,12
+sessione,STR,PRO,Probabilità,64,4,6.25,20,15,29,4,0,0
+sessione,STR,COM,Combinatoria,64,6,9.38,20,15,29,6,0,0
+sessione,STR,STA,Statistica e dati,64,0,0.00,20,15,29,0,0,0
+sessione,STR,MOD,Modellizzazione,64,9,14.06,20,15,29,1,3,5
+sessione,STR,LIM,Limiti e continuità,64,15,23.44,20,15,29,0,6,9
+sessione,STR,DER,Calcolo differenziale,64,32,50.00,20,15,29,0,8,24
+sessione,STR,OTT,Ottimizzazione,64,8,12.50,20,15,29,2,2,4
+sessione,STR,INT,Calcolo integrale,64,15,23.44,20,15,29,0,5,10
+sessione,STR,RIG,Ragionamento e prova,64,16,25.00,20,15,29,8,3,5
+prova,M-2023-ORD,ALG,Algebra,16,3,18.75,3,6,7,1,2,0
+prova,M-2023-ORD,PAR,Parametri,16,8,50.00,3,6,7,0,3,5
+prova,M-2023-ORD,FUN,Proprietà delle funzioni,16,4,25.00,3,6,7,0,3,1
+prova,M-2023-ORD,GRA,Rappresentazioni,16,6,37.50,3,6,7,0,3,3
+prova,M-2023-ORD,INV,Inversione e composizione,16,1,6.25,3,6,7,0,1,0
+prova,M-2023-ORD,GEP,Geometria piana,16,1,6.25,3,6,7,1,0,0
+prova,M-2023-ORD,CON,Geometria analitica e coniche,16,5,31.25,3,6,7,1,3,1
+prova,M-2023-ORD,SPZ,Geometria nello spazio,16,2,12.50,3,6,7,1,1,0
+prova,M-2023-ORD,TRI,Trigonometria,16,1,6.25,3,6,7,0,0,1
+prova,M-2023-ORD,EXP,Esponenziali e logaritmi,16,0,0.00,3,6,7,0,0,0
+prova,M-2023-ORD,PRO,Probabilità,16,1,6.25,3,6,7,1,0,0
+prova,M-2023-ORD,COM,Combinatoria,16,0,0.00,3,6,7,0,0,0
+prova,M-2023-ORD,STA,Statistica e dati,16,0,0.00,3,6,7,0,0,0
+prova,M-2023-ORD,MOD,Modellizzazione,16,0,0.00,3,6,7,0,0,0
+prova,M-2023-ORD,LIM,Limiti e continuità,16,4,25.00,3,6,7,0,1,3
+prova,M-2023-ORD,DER,Calcolo differenziale,16,9,56.25,3,6,7,0,4,5
+prova,M-2023-ORD,OTT,Ottimizzazione,16,1,6.25,3,6,7,0,1,0
+prova,M-2023-ORD,INT,Calcolo integrale,16,3,18.75,3,6,7,0,0,3
+prova,M-2023-ORD,RIG,Ragionamento e prova,16,6,37.50,3,6,7,1,3,2
+prova,M-2023-SUP,ALG,Algebra,16,5,31.25,3,5,8,0,3,2
+prova,M-2023-SUP,PAR,Parametri,16,5,31.25,3,5,8,0,3,2
+prova,M-2023-SUP,FUN,Proprietà delle funzioni,16,3,18.75,3,5,8,0,2,1
+prova,M-2023-SUP,GRA,Rappresentazioni,16,4,25.00,3,5,8,0,2,2
+prova,M-2023-SUP,INV,Inversione e composizione,16,0,0.00,3,5,8,0,0,0
+prova,M-2023-SUP,GEP,Geometria piana,16,2,12.50,3,5,8,1,1,0
+prova,M-2023-SUP,CON,Geometria analitica e coniche,16,5,31.25,3,5,8,1,2,2
+prova,M-2023-SUP,SPZ,Geometria nello spazio,16,2,12.50,3,5,8,1,1,0
+prova,M-2023-SUP,TRI,Trigonometria,16,0,0.00,3,5,8,0,0,0
+prova,M-2023-SUP,EXP,Esponenziali e logaritmi,16,3,18.75,3,5,8,0,0,3
+prova,M-2023-SUP,PRO,Probabilità,16,1,6.25,3,5,8,1,0,0
+prova,M-2023-SUP,COM,Combinatoria,16,1,6.25,3,5,8,1,0,0
+prova,M-2023-SUP,STA,Statistica e dati,16,0,0.00,3,5,8,0,0,0
+prova,M-2023-SUP,MOD,Modellizzazione,16,1,6.25,3,5,8,0,1,0
+prova,M-2023-SUP,LIM,Limiti e continuità,16,2,12.50,3,5,8,0,0,2
+prova,M-2023-SUP,DER,Calcolo differenziale,16,11,68.75,3,5,8,0,5,6
+prova,M-2023-SUP,OTT,Ottimizzazione,16,2,12.50,3,5,8,0,1,1
+prova,M-2023-SUP,INT,Calcolo integrale,16,6,37.50,3,5,8,0,1,5
+prova,M-2023-SUP,RIG,Ragionamento e prova,16,3,18.75,3,5,8,1,0,2
+prova,M-2023-STR,ALG,Algebra,16,5,31.25,4,7,5,1,2,2
+prova,M-2023-STR,PAR,Parametri,16,4,25.00,4,7,5,0,2,2
+prova,M-2023-STR,FUN,Proprietà delle funzioni,16,5,31.25,4,7,5,0,3,2
+prova,M-2023-STR,GRA,Rappresentazioni,16,5,31.25,4,7,5,0,4,1
+prova,M-2023-STR,INV,Inversione e composizione,16,1,6.25,4,7,5,1,0,0
+prova,M-2023-STR,GEP,Geometria piana,16,3,18.75,4,7,5,1,2,0
+prova,M-2023-STR,CON,Geometria analitica e coniche,16,2,12.50,4,7,5,1,1,0
+prova,M-2023-STR,SPZ,Geometria nello spazio,16,2,12.50,4,7,5,1,1,0
+prova,M-2023-STR,TRI,Trigonometria,16,0,0.00,4,7,5,0,0,0
+prova,M-2023-STR,EXP,Esponenziali e logaritmi,16,4,25.00,4,7,5,1,2,1
+prova,M-2023-STR,PRO,Probabilità,16,1,6.25,4,7,5,1,0,0
+prova,M-2023-STR,COM,Combinatoria,16,1,6.25,4,7,5,1,0,0
+prova,M-2023-STR,STA,Statistica e dati,16,0,0.00,4,7,5,0,0,0
+prova,M-2023-STR,MOD,Modellizzazione,16,2,12.50,4,7,5,0,1,1
+prova,M-2023-STR,LIM,Limiti e continuità,16,5,31.25,4,7,5,0,3,2
+prova,M-2023-STR,DER,Calcolo differenziale,16,7,43.75,4,7,5,0,3,4
+prova,M-2023-STR,OTT,Ottimizzazione,16,2,12.50,4,7,5,0,1,1
+prova,M-2023-STR,INT,Calcolo integrale,16,4,25.00,4,7,5,0,3,1
+prova,M-2023-STR,RIG,Ragionamento e prova,16,5,31.25,4,7,5,2,1,2
+prova,M-2024-ORD,ALG,Algebra,16,7,43.75,5,6,5,3,4,0
+prova,M-2024-ORD,PAR,Parametri,16,6,37.50,5,6,5,0,5,1
+prova,M-2024-ORD,FUN,Proprietà delle funzioni,16,3,18.75,5,6,5,0,2,1
+prova,M-2024-ORD,GRA,Rappresentazioni,16,5,31.25,5,6,5,1,3,1
+prova,M-2024-ORD,INV,Inversione e composizione,16,0,0.00,5,6,5,0,0,0
+prova,M-2024-ORD,GEP,Geometria piana,16,3,18.75,5,6,5,2,0,1
+prova,M-2024-ORD,CON,Geometria analitica e coniche,16,4,25.00,5,6,5,2,1,1
+prova,M-2024-ORD,SPZ,Geometria nello spazio,16,1,6.25,5,6,5,1,0,0
+prova,M-2024-ORD,TRI,Trigonometria,16,3,18.75,5,6,5,1,0,2
+prova,M-2024-ORD,EXP,Esponenziali e logaritmi,16,0,0.00,5,6,5,0,0,0
+prova,M-2024-ORD,PRO,Probabilità,16,1,6.25,5,6,5,0,1,0
+prova,M-2024-ORD,COM,Combinatoria,16,1,6.25,5,6,5,0,1,0
+prova,M-2024-ORD,STA,Statistica e dati,16,0,0.00,5,6,5,0,0,0
+prova,M-2024-ORD,MOD,Modellizzazione,16,2,12.50,5,6,5,2,0,0
+prova,M-2024-ORD,LIM,Limiti e continuità,16,4,25.00,5,6,5,0,1,3
+prova,M-2024-ORD,DER,Calcolo differenziale,16,7,43.75,5,6,5,0,4,3
+prova,M-2024-ORD,OTT,Ottimizzazione,16,2,12.50,5,6,5,1,1,0
+prova,M-2024-ORD,INT,Calcolo integrale,16,3,18.75,5,6,5,0,0,3
+prova,M-2024-ORD,RIG,Ragionamento e prova,16,5,31.25,5,6,5,3,0,2
+prova,M-2024-SUP,ALG,Algebra,16,6,37.50,7,4,5,4,1,1
+prova,M-2024-SUP,PAR,Parametri,16,8,50.00,7,4,5,3,2,3
+prova,M-2024-SUP,FUN,Proprietà delle funzioni,16,5,31.25,7,4,5,1,3,1
+prova,M-2024-SUP,GRA,Rappresentazioni,16,6,37.50,7,4,5,2,3,1
+prova,M-2024-SUP,INV,Inversione e composizione,16,1,6.25,7,4,5,0,1,0
+prova,M-2024-SUP,GEP,Geometria piana,16,3,18.75,7,4,5,3,0,0
+prova,M-2024-SUP,CON,Geometria analitica e coniche,16,3,18.75,7,4,5,2,0,1
+prova,M-2024-SUP,SPZ,Geometria nello spazio,16,1,6.25,7,4,5,1,0,0
+prova,M-2024-SUP,TRI,Trigonometria,16,1,6.25,7,4,5,1,0,0
+prova,M-2024-SUP,EXP,Esponenziali e logaritmi,16,5,31.25,7,4,5,1,3,1
+prova,M-2024-SUP,PRO,Probabilità,16,2,12.50,7,4,5,2,0,0
+prova,M-2024-SUP,COM,Combinatoria,16,2,12.50,7,4,5,2,0,0
+prova,M-2024-SUP,STA,Statistica e dati,16,0,0.00,7,4,5,0,0,0
+prova,M-2024-SUP,MOD,Modellizzazione,16,1,6.25,7,4,5,0,0,1
+prova,M-2024-SUP,LIM,Limiti e continuità,16,3,18.75,7,4,5,0,2,1
+prova,M-2024-SUP,DER,Calcolo differenziale,16,5,31.25,7,4,5,0,1,4
+prova,M-2024-SUP,OTT,Ottimizzazione,16,0,0.00,7,4,5,0,0,0
+prova,M-2024-SUP,INT,Calcolo integrale,16,3,18.75,7,4,5,0,1,2
+prova,M-2024-SUP,RIG,Ragionamento e prova,16,7,43.75,7,4,5,5,2,0
+prova,M-2024-STR,ALG,Algebra,16,7,43.75,5,1,10,2,1,4
+prova,M-2024-STR,PAR,Parametri,16,6,37.50,5,1,10,1,1,4
+prova,M-2024-STR,FUN,Proprietà delle funzioni,16,4,25.00,5,1,10,1,0,3
+prova,M-2024-STR,GRA,Rappresentazioni,16,4,25.00,5,1,10,1,0,3
+prova,M-2024-STR,INV,Inversione e composizione,16,0,0.00,5,1,10,0,0,0
+prova,M-2024-STR,GEP,Geometria piana,16,3,18.75,5,1,10,2,1,0
+prova,M-2024-STR,CON,Geometria analitica e coniche,16,3,18.75,5,1,10,2,0,1
+prova,M-2024-STR,SPZ,Geometria nello spazio,16,1,6.25,5,1,10,1,0,0
+prova,M-2024-STR,TRI,Trigonometria,16,0,0.00,5,1,10,0,0,0
+prova,M-2024-STR,EXP,Esponenziali e logaritmi,16,3,18.75,5,1,10,0,0,3
+prova,M-2024-STR,PRO,Probabilità,16,1,6.25,5,1,10,1,0,0
+prova,M-2024-STR,COM,Combinatoria,16,1,6.25,5,1,10,1,0,0
+prova,M-2024-STR,STA,Statistica e dati,16,0,0.00,5,1,10,0,0,0
+prova,M-2024-STR,MOD,Modellizzazione,16,1,6.25,5,1,10,0,0,1
+prova,M-2024-STR,LIM,Limiti e continuità,16,3,18.75,5,1,10,0,0,3
+prova,M-2024-STR,DER,Calcolo differenziale,16,9,56.25,5,1,10,0,0,9
+prova,M-2024-STR,OTT,Ottimizzazione,16,1,6.25,5,1,10,0,0,1
+prova,M-2024-STR,INT,Calcolo integrale,16,5,31.25,5,1,10,0,1,4
+prova,M-2024-STR,RIG,Ragionamento e prova,16,5,31.25,5,1,10,3,0,2
+prova,M-2025-ORD,ALG,Algebra,16,4,25.00,5,6,5,1,2,1
+prova,M-2025-ORD,PAR,Parametri,16,7,43.75,5,6,5,1,3,3
+prova,M-2025-ORD,FUN,Proprietà delle funzioni,16,4,25.00,5,6,5,0,3,1
+prova,M-2025-ORD,GRA,Rappresentazioni,16,7,43.75,5,6,5,0,4,3
+prova,M-2025-ORD,INV,Inversione e composizione,16,1,6.25,5,6,5,0,1,0
+prova,M-2025-ORD,GEP,Geometria piana,16,4,25.00,5,6,5,2,1,1
+prova,M-2025-ORD,CON,Geometria analitica e coniche,16,7,43.75,5,6,5,2,4,1
+prova,M-2025-ORD,SPZ,Geometria nello spazio,16,1,6.25,5,6,5,1,0,0
+prova,M-2025-ORD,TRI,Trigonometria,16,2,12.50,5,6,5,0,1,1
+prova,M-2025-ORD,EXP,Esponenziali e logaritmi,16,4,25.00,5,6,5,0,3,1
+prova,M-2025-ORD,PRO,Probabilità,16,1,6.25,5,6,5,1,0,0
+prova,M-2025-ORD,COM,Combinatoria,16,2,12.50,5,6,5,2,0,0
+prova,M-2025-ORD,STA,Statistica e dati,16,0,0.00,5,6,5,0,0,0
+prova,M-2025-ORD,MOD,Modellizzazione,16,1,6.25,5,6,5,0,1,0
+prova,M-2025-ORD,LIM,Limiti e continuità,16,2,12.50,5,6,5,0,1,1
+prova,M-2025-ORD,DER,Calcolo differenziale,16,10,62.50,5,6,5,0,6,4
+prova,M-2025-ORD,OTT,Ottimizzazione,16,2,12.50,5,6,5,1,1,0
+prova,M-2025-ORD,INT,Calcolo integrale,16,3,18.75,5,6,5,0,0,3
+prova,M-2025-ORD,RIG,Ragionamento e prova,16,2,12.50,5,6,5,2,0,0
+prova,M-2025-SUP,ALG,Algebra,16,8,50.00,7,1,8,4,1,3
+prova,M-2025-SUP,PAR,Parametri,16,6,37.50,7,1,8,0,1,5
+prova,M-2025-SUP,FUN,Proprietà delle funzioni,16,4,25.00,7,1,8,1,1,2
+prova,M-2025-SUP,GRA,Rappresentazioni,16,5,31.25,7,1,8,0,1,4
+prova,M-2025-SUP,INV,Inversione e composizione,16,1,6.25,7,1,8,0,0,1
+prova,M-2025-SUP,GEP,Geometria piana,16,2,12.50,7,1,8,2,0,0
+prova,M-2025-SUP,CON,Geometria analitica e coniche,16,2,12.50,7,1,8,2,0,0
+prova,M-2025-SUP,SPZ,Geometria nello spazio,16,1,6.25,7,1,8,1,0,0
+prova,M-2025-SUP,TRI,Trigonometria,16,3,18.75,7,1,8,2,0,1
+prova,M-2025-SUP,EXP,Esponenziali e logaritmi,16,8,50.00,7,1,8,1,1,6
+prova,M-2025-SUP,PRO,Probabilità,16,1,6.25,7,1,8,1,0,0
+prova,M-2025-SUP,COM,Combinatoria,16,2,12.50,7,1,8,2,0,0
+prova,M-2025-SUP,STA,Statistica e dati,16,0,0.00,7,1,8,0,0,0
+prova,M-2025-SUP,MOD,Modellizzazione,16,1,6.25,7,1,8,0,0,1
+prova,M-2025-SUP,LIM,Limiti e continuità,16,4,25.00,7,1,8,0,0,4
+prova,M-2025-SUP,DER,Calcolo differenziale,16,5,31.25,7,1,8,0,1,4
+prova,M-2025-SUP,OTT,Ottimizzazione,16,2,12.50,7,1,8,1,0,1
+prova,M-2025-SUP,INT,Calcolo integrale,16,3,18.75,7,1,8,0,0,3
+prova,M-2025-SUP,RIG,Ragionamento e prova,16,4,25.00,7,1,8,4,0,0
+prova,M-2025-STR,ALG,Algebra,16,7,43.75,6,5,5,3,2,2
+prova,M-2025-STR,PAR,Parametri,16,6,37.50,6,5,5,1,2,3
+prova,M-2025-STR,FUN,Proprietà delle funzioni,16,6,37.50,6,5,5,1,4,1
+prova,M-2025-STR,GRA,Rappresentazioni,16,5,31.25,6,5,5,0,3,2
+prova,M-2025-STR,INV,Inversione e composizione,16,1,6.25,6,5,5,0,1,0
+prova,M-2025-STR,GEP,Geometria piana,16,2,12.50,6,5,5,1,1,0
+prova,M-2025-STR,CON,Geometria analitica e coniche,16,4,25.00,6,5,5,2,1,1
+prova,M-2025-STR,SPZ,Geometria nello spazio,16,1,6.25,6,5,5,1,0,0
+prova,M-2025-STR,TRI,Trigonometria,16,1,6.25,6,5,5,1,0,0
+prova,M-2025-STR,EXP,Esponenziali e logaritmi,16,2,12.50,6,5,5,0,1,1
+prova,M-2025-STR,PRO,Probabilità,16,1,6.25,6,5,5,1,0,0
+prova,M-2025-STR,COM,Combinatoria,16,2,12.50,6,5,5,2,0,0
+prova,M-2025-STR,STA,Statistica e dati,16,0,0.00,6,5,5,0,0,0
+prova,M-2025-STR,MOD,Modellizzazione,16,1,6.25,6,5,5,0,1,0
+prova,M-2025-STR,LIM,Limiti e continuità,16,3,18.75,6,5,5,0,2,1
+prova,M-2025-STR,DER,Calcolo differenziale,16,9,56.25,6,5,5,0,5,4
+prova,M-2025-STR,OTT,Ottimizzazione,16,2,12.50,6,5,5,1,1,0
+prova,M-2025-STR,INT,Calcolo integrale,16,3,18.75,6,5,5,0,0,3
+prova,M-2025-STR,RIG,Ragionamento e prova,16,3,18.75,6,5,5,1,1,1
+prova,M-2026-ORD,ALG,Algebra,16,4,25.00,6,4,6,2,2,0
+prova,M-2026-ORD,PAR,Parametri,16,5,31.25,6,4,6,1,2,2
+prova,M-2026-ORD,FUN,Proprietà delle funzioni,16,4,25.00,6,4,6,1,2,1
+prova,M-2026-ORD,GRA,Rappresentazioni,16,4,25.00,6,4,6,0,3,1
+prova,M-2026-ORD,INV,Inversione e composizione,16,0,0.00,6,4,6,0,0,0
+prova,M-2026-ORD,GEP,Geometria piana,16,1,6.25,6,4,6,1,0,0
+prova,M-2026-ORD,CON,Geometria analitica e coniche,16,2,12.50,6,4,6,1,0,1
+prova,M-2026-ORD,SPZ,Geometria nello spazio,16,2,12.50,6,4,6,1,0,1
+prova,M-2026-ORD,TRI,Trigonometria,16,2,12.50,6,4,6,1,1,0
+prova,M-2026-ORD,EXP,Esponenziali e logaritmi,16,2,12.50,6,4,6,1,1,0
+prova,M-2026-ORD,PRO,Probabilità,16,1,6.25,6,4,6,1,0,0
+prova,M-2026-ORD,COM,Combinatoria,16,2,12.50,6,4,6,2,0,0
+prova,M-2026-ORD,STA,Statistica e dati,16,1,6.25,6,4,6,1,0,0
+prova,M-2026-ORD,MOD,Modellizzazione,16,4,25.00,6,4,6,2,1,1
+prova,M-2026-ORD,LIM,Limiti e continuità,16,4,25.00,6,4,6,0,4,0
+prova,M-2026-ORD,DER,Calcolo differenziale,16,8,50.00,6,4,6,0,3,5
+prova,M-2026-ORD,OTT,Ottimizzazione,16,1,6.25,6,4,6,0,0,1
+prova,M-2026-ORD,INT,Calcolo integrale,16,3,18.75,6,4,6,0,0,3
+prova,M-2026-ORD,RIG,Ragionamento e prova,16,5,31.25,6,4,6,2,0,3
+prova,M-2026-SUP,ALG,Algebra,16,6,37.50,4,10,2,0,6,0
+prova,M-2026-SUP,PAR,Parametri,16,7,43.75,4,10,2,0,7,0
+prova,M-2026-SUP,FUN,Proprietà delle funzioni,16,5,31.25,4,10,2,0,5,0
+prova,M-2026-SUP,GRA,Rappresentazioni,16,5,31.25,4,10,2,0,4,1
+prova,M-2026-SUP,INV,Inversione e composizione,16,0,0.00,4,10,2,0,0,0
+prova,M-2026-SUP,GEP,Geometria piana,16,3,18.75,4,10,2,1,1,1
+prova,M-2026-SUP,CON,Geometria analitica e coniche,16,6,37.50,4,10,2,1,4,1
+prova,M-2026-SUP,SPZ,Geometria nello spazio,16,1,6.25,4,10,2,1,0,0
+prova,M-2026-SUP,TRI,Trigonometria,16,1,6.25,4,10,2,0,1,0
+prova,M-2026-SUP,EXP,Esponenziali e logaritmi,16,3,18.75,4,10,2,0,2,1
+prova,M-2026-SUP,PRO,Probabilità,16,2,12.50,4,10,2,2,0,0
+prova,M-2026-SUP,COM,Combinatoria,16,2,12.50,4,10,2,2,0,0
+prova,M-2026-SUP,STA,Statistica e dati,16,0,0.00,4,10,2,0,0,0
+prova,M-2026-SUP,MOD,Modellizzazione,16,3,18.75,4,10,2,0,2,1
+prova,M-2026-SUP,LIM,Limiti e continuità,16,4,25.00,4,10,2,0,4,0
+prova,M-2026-SUP,DER,Calcolo differenziale,16,10,62.50,4,10,2,0,9,1
+prova,M-2026-SUP,OTT,Ottimizzazione,16,1,6.25,4,10,2,0,1,0
+prova,M-2026-SUP,INT,Calcolo integrale,16,2,12.50,4,10,2,0,1,1
+prova,M-2026-SUP,RIG,Ragionamento e prova,16,5,31.25,4,10,2,1,3,1
+prova,M-2026-STR,ALG,Algebra,16,6,37.50,5,2,9,3,2,1
+prova,M-2026-STR,PAR,Parametri,16,5,31.25,5,2,9,0,0,5
+prova,M-2026-STR,FUN,Proprietà delle funzioni,16,4,25.00,5,2,9,0,1,3
+prova,M-2026-STR,GRA,Rappresentazioni,16,4,25.00,5,2,9,0,0,4
+prova,M-2026-STR,INV,Inversione e composizione,16,1,6.25,5,2,9,0,1,0
+prova,M-2026-STR,GEP,Geometria piana,16,2,12.50,5,2,9,2,0,0
+prova,M-2026-STR,CON,Geometria analitica e coniche,16,3,18.75,5,2,9,1,0,2
+prova,M-2026-STR,SPZ,Geometria nello spazio,16,1,6.25,5,2,9,1,0,0
+prova,M-2026-STR,TRI,Trigonometria,16,0,0.00,5,2,9,0,0,0
+prova,M-2026-STR,EXP,Esponenziali e logaritmi,16,10,62.50,5,2,9,1,2,7
+prova,M-2026-STR,PRO,Probabilità,16,1,6.25,5,2,9,1,0,0
+prova,M-2026-STR,COM,Combinatoria,16,2,12.50,5,2,9,2,0,0
+prova,M-2026-STR,STA,Statistica e dati,16,0,0.00,5,2,9,0,0,0
+prova,M-2026-STR,MOD,Modellizzazione,16,5,31.25,5,2,9,1,1,3
+prova,M-2026-STR,LIM,Limiti e continuità,16,4,25.00,5,2,9,0,1,3
+prova,M-2026-STR,DER,Calcolo differenziale,16,7,43.75,5,2,9,0,0,7
+prova,M-2026-STR,OTT,Ottimizzazione,16,3,18.75,5,2,9,1,0,2
+prova,M-2026-STR,INT,Calcolo integrale,16,3,18.75,5,2,9,0,1,2
+prova,M-2026-STR,RIG,Ragionamento e prova,16,3,18.75,5,2,9,2,1,0

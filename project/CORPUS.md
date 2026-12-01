@@ -1,4 +1,4 @@
-# Corpus storico e tassonomia delle competenze — v0.1
+# Corpus storico e tassonomia delle competenze — v0.2
 
 **Rilevazione: 1 dicembre 2026.** Il corpus è un repertorio di fonti, non un elenco di prove somministrate da Matematica 01. Serve a progettare competenze trasferibili, entro i prerequisiti del curricolo; non a stimare la probabilità di uscita di argomenti nel 2028.
 
@@ -19,6 +19,9 @@
 - [Manifest PDF](../docs/corpus/manifest.csv): URL, percorso relativo nel pacchetto di ricerca, pagine, byte e hash.
 - [Tassonomia CSV](../docs/corpus/tassonomia.csv): 19 famiglie di abilità.
 - [Codifica pilota](../docs/corpus/unita-pilota.csv): 64 unità della sessione ordinaria 2023, 2024, 2025, 2026: 8 sottopunti dei problemi + 8 quesiti per ciascun anno. Un quesito resta una sola unità anche se contiene più richieste; evitare il confronto grezzo con formati storici diversi.
+- [Codifica estesa](../docs/corpus/unita-2023-2026.csv): 192 unità delle 12 sessioni nazionali 2023–2026 (64 ordinarie + 128 suppletive/straordinarie).
+- [Matrice multilabel](../docs/corpus/matrice-2023-2026.csv) e [sintesi per strato](../docs/corpus/sintesi-2023-2026.csv): frequenze con denominatori e fasi, rigenerabili con `scripts/matrice.py`.
+- [Pagina delle competenze](../docs/corpus/competenze.html) e [lettura didattica](MATRICE_COMPETENZE.md).
 - [Portale fonti](../docs/corpus/index.html): consultazione senza download dei dati.
 
 I PDF sono mantenuti separati dal repository; non si ripubblicano raccolte o soluzioni di terzi. Il volume Battaia–Suppa dichiara [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it); preservare il PDF integro, attribuire e non redistribuire modifiche. I testi delle prove rimandano alle fonti; nessuna licenza del progetto estesa ai materiali altrui.
@@ -56,7 +59,7 @@ Separiamo **oggetto** (contenuto), **abilità osservabile** (azione), **competen
 - A = analisi: unità completa da rinviare dopo i pertinenti contenuti curricolari; l'eventuale richiamo propedeutico non anticipa le definizioni formali.
 - Stato di codifica: lettura e classificazione iniziale, non doppia codifica indipendente, non soluzione integrale verificata. La scelta E/M/A è una proposta revisionabile dal docente; le alternative indicate non sono soluzioni già collaudate.
 
-Pilota: 19 E, 22 M, 23 A. Le occorrenze dei tag non sono mutuamente esclusive, quindi non sommano a 64. Non estrapolare frequenze all'intero secolo, né confondere la compresenza di tag con difficoltà effettiva degli studenti. La scelta delle quattro annate recenti è intenzionale e non casuale.
+Pilota (conservato per tracciabilità): 19 E, 22 M, 23 A. Estensione nazionale: 60 E, 57 M, 75 A su 192 unità. Le 117 unità E+M sono un bacino di possibili attività o adattamenti, non una misura della quota immediatamente somministrabile in quarta. Le occorrenze dei tag non sono mutuamente esclusive, quindi non sommano a 64. Non estrapolare frequenze all'intero secolo, né confondere la compresenza di tag con difficoltà effettiva degli studenti. La scelta delle quattro annate recenti è intenzionale e non casuale.
 
 ## Procedura di codifica estesa
 
@@ -82,5 +85,6 @@ La distribuzione mensile si decide sui prerequisiti effettivi. Le attività di r
 - [x] Reperire e scaricare il nucleo documentale storico/recenti/2022; garantire tracciabilità e integrità del file.
 - [x] Prima tassonomia e codifica pilota su quattro ordinarie.
 - [ ] Riscontrare lacune storiche/estero/varianti e completare deduplicazione.
-- [ ] Estendere la codifica a suppletive e straordinarie 2023–2026 e 2015–2019; poi stratificare per epoche.
+- [x] Estendere la codifica alle suppletive e straordinarie nazionali 2023–2026; matrice per anno, tipo di sessione e prova.
+- [ ] Estendere la codifica al 2015–2018, 2019 interdisciplinare separato e varianti estere; poi stratificare per epoche.
 - [ ] Revisione docente delle categorie e soluzioni elementari; verificare copertura curricolare prima della progettazione mensile.

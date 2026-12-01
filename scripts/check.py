@@ -72,3 +72,7 @@ for u in units:
     assert u['exam'] in by_id and u['id']==u['exam']+'-'+u['unit']
     assert u['phase'] in {'E','M','A'} and set(u['tags'].split(';'))<=codes and u['summary'] and u['entry']
 print(f'OK corpus: {len(corpus)} voci, {len(manifest)} PDF nel manifest, {len(taxonomy)} famiglie, {len(units)} unità codificate.')
+
+# La matrice e la pagina devono essere allineate alla codifica estesa.
+import subprocess, sys
+subprocess.run([sys.executable, str(ROOT / "scripts/matrice.py"), "--check"], check=True)
