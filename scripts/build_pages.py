@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
-FILES = set([".nojekyll","index.html","percorso.html","archivio.html","style.css","hero-motion.js","favicon.svg","sitemap.xml","materiali/index.html","materiali/allenamento-01.html","materiali/allenamento-01.pdf","materiali/allenamento-01.tex","materiali/catalogo.json","corpus/index.html","corpus/competenze.html","corpus/indice.csv","corpus/manifest.csv","corpus/tassonomia.csv","corpus/unita-pilota.csv","corpus/unita-2023-2026.csv","corpus/matrice-2023-2026.csv","corpus/sintesi-2023-2026.csv","corpus/soluzioni-2023-2026.csv"])
+FILES = set([".nojekyll","index.html","percorso.html","archivio.html","style.css","hero-motion.js","library-filter.js","favicon.svg","sitemap.xml","materiali/index.html","materiali/allenamento-01.html","materiali/allenamento-01.pdf","materiali/allenamento-01.tex","materiali/catalogo.json","corpus/index.html","corpus/competenze.html","corpus/indice.csv","corpus/manifest.csv","corpus/tassonomia.csv","corpus/unita-pilota.csv","corpus/unita-2023-2026.csv","corpus/matrice-2023-2026.csv","corpus/sintesi-2023-2026.csv","corpus/soluzioni-2023-2026.csv"])
 BASE = "https://fantarick.github.io/matematica-01/"
 
 class Head(HTMLParser):
