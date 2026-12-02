@@ -16,8 +16,8 @@ const harness=`<!doctype html><meta charset="utf-8"><title>Workspace smoke</titl
        for(const page of ["index.html","materiali/index.html?argomento=funzioni&tipo=svolti#workspace"]){
          const f=await frame("/matematica-01/"+prefix+page,width),w=f.contentWindow,d=f.contentDocument;
          const name=prefix+page+" @"+width;
-         check(d.documentElement.clientWidth===width,name+": viewport");
-         check(d.documentElement.scrollWidth<=width+2,name+": no horizontal overflow");
+         check(w.innerWidth===width,name+": viewport");
+         check(d.documentElement.scrollWidth<=d.documentElement.clientWidth+2,name+": no horizontal overflow");
          check(d.querySelectorAll("main").length===1 && d.querySelectorAll("h1").length===1,name+": structure");
          const nav=d.querySelector(".ws-index");
          check(!!nav && nav.querySelectorAll(".ws-topic-icon").length===6,name+": topic icons");
