@@ -28,4 +28,5 @@ Revisione periodica sulla base delle difficoltà emerse e del programma realment
 ## Collaudo e stabilizzazione del portale
 
 - [x] Baseline del 2 dicembre 2026: 56 casi, 39 PASS, 12 FAIL, 5 NV; nessun P0, un P1.
-- [ ] Migrazione Pages selettiva, verifica canonici e URL storici, correzioni accessibilità e regressione live ([piano QA](QA_PAGES.md)).
+- [x] Migrazione Pages selettiva, verifica dei canonici e degli URL storici, correzioni di accessibilità e collaudo di regressione ([rapporto v1.0.0](QA_RELEASE_1.0.0.md)).
+- [x] Pubblicazione su `main` subordinata alla validazione dell’artefatto ([runbook](QA_PAGES.md)).
