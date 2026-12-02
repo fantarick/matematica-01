@@ -26,3 +26,15 @@ Artefatto statico costruito esclusivamente dai file ammessi in docs, con copia b
 | QA-10 | Chiarito archivio e consultazione annuale | Precisazione tangenza in HTML, TeX e PDF insieme, non modificare un solo formato |
 
 Restano inoltre compilazione TeX in ambiente funzionante, misure prestazionali a cache fredda e audit assistivo completo. Nessun esito PASS post-deploy dichiarato prima della verifica.
+
+## Rollback del cutover
+
+Prima del cambio di sorgente registrare il ramo `main`, la cartella `/ (root)`, il commit corrente e l'ultimo deploy riuscito. Il riferimento del precedente collaudo è `f9095ca7b915313090c43a1f4b6800493cadef41` (run 46864261984).
+
+Se la home, un alias didattico o un download non funziona dopo la propagazione del nuovo deploy, controllare il job di pubblicazione e correggere l'artefatto. Se il problema persiste, in Settings → Pages ripristinare **Deploy from a branch → main → / (root)**, salvare e attendere il build Pages. Verificare che `/matematica-01/docs/`, la scheda, il PDF, il TeX e l'indice CSV tornino HTTP 200. La home della configurazione precedente è la pagina generata dal README e i documenti del repository possono essere presenti anche su Pages. Lasciare la pubblicazione automatica sospesa finché il cutover non viene ripetuto e verificato.
+
+Per un errore successivo al cutover, ripristinare il contenuto dell'ultimo commit verificato con un revert su `main`. Il workflow ricostruisce il sito, esegue i controlli e pubblica il commit di ripristino. Usare il rollback della sorgente solo se GitHub Actions non riesce a pubblicare un artefatto funzionante.
+
+## Rigenerazione del PDF didattico
+
+La scheda HTML è il sorgente editoriale del PDF. Con Python, `lxml`, WeasyPrint 68.1 e il font DejaVu Sans installati, eseguire `python3 scripts/print_material.py docs/materiali/allenamento-01.html`. Il PDF risultante contiene tag, lingua italiana, consegne e soluzioni su pagine distinte. Controllare anche il sorgente TeX e confrontare i tre formati quando cambia una formulazione matematica.
