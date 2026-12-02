@@ -21,6 +21,10 @@
 
 Le frequenze maggiori sono DER (97), PAR (73), ALG (68), GRA (60), RIG (53), FUN (51). Il calcolo differenziale è il più frequente nel complesso, ma è concentrato nelle fasi M e A: non deve guidare l'ordine del lavoro in quarta. L'algebra compare in 24 unità E e 28 M; il rigore in 27 E e 11 M; i parametri in 7 E e 31 M; le rappresentazioni in 4 E e 30 M. La frequenza non è una misura del rendimento della classe né di importanza assoluta.
 
+## Risoluzioni di riferimento
+
+Dal 2 dicembre 2026, ogni sessione ha due riferimenti pubblici di svolgimento, Tomasi e Vincoli. [Registro CSV](../docs/corpus/soluzioni-2023-2026.csv) · [Metodo di riuso e controllo](FONTI_RISOLUZIONI.md). Le risoluzioni esterne sono riferimenti, non dimostrazioni già validate di ogni alternativa elementare: confrontare e verificare le strategie pertinenti prima dell'impiego in classe.
+
 ## Dal tag all'abilità osservabile
 
 | Nucleo trasferibile | Tag di riferimento | Evidenze di apprendimento | In quarta: ingresso possibile |

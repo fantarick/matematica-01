@@ -11,6 +11,7 @@ Matematica 01 è un'iniziativa didattica personale di Riccardo Carli. L'obiettiv
 - [Traiettoria 2026–2028](project/ROADMAP.md)
 - [Corpus storico delle tracce e tassonomia](project/CORPUS.md)
 - [Matrice delle competenze 2023–2026](docs/corpus/competenze.html) · [lettura didattica](project/MATRICE_COMPETENZE.md)
+- [Fonti delle risoluzioni e riuso didattico](project/FONTI_RISOLUZIONI.md)
 - [Catalogo dei materiali](docs/materiali/index.html)
 - [Regole di pubblicazione](project/PUBBLICAZIONE.md)
 - [Contribuire](CONTRIBUTING.md)

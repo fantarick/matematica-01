@@ -1,4 +1,4 @@
-# Corpus storico e tassonomia delle competenze — v0.2
+# Corpus storico e tassonomia delle competenze — v0.3
 
 **Rilevazione: 1 dicembre 2026.** Il corpus è un repertorio di fonti, non un elenco di prove somministrate da Matematica 01. Serve a progettare competenze trasferibili, entro i prerequisiti del curricolo; non a stimare la probabilità di uscita di argomenti nel 2028.
 
@@ -13,6 +13,10 @@
 
 **Totale indice:** 504 voci documentarie, NON 504 tracce uniche. Le 13 simulazioni sono identificabili; le 62 prove locali sono separate. Non si presume che tutte le prove mai esistite siano reperibili né che le sezioni storiche siano reciprocamente indipendenti. Il manifest di acquisizione registra 86 PDF scaricati e validati con firma PDF, pdfinfo, dimensione e SHA-256; il volume storico raggruppa molte tracce; 4 copie originali del 2019 sono riscontri, non addendi dell'indice.
 
+## Risoluzioni pubbliche
+
+Aggiornamento 2 dicembre 2026: le 12 sessioni nazionali 2023–2026 hanno ora due riferimenti per ciascuna prova, nell'indice di Luigi Tomasi e nei PDF di Marco Vincoli pubblicati dal Liceo Galilei di Verona. Sono svolgimenti di autori identificati, non soluzioni ministeriali. Si consultano per classificare strumenti e strategie e verificare adattamenti, senza riscrivere ogni prova. Metodo, verifica delle fonti e limiti: [Fonti delle risoluzioni](FONTI_RISOLUZIONI.md).
+
 ## File pubblici
 
 - [Indice CSV](../docs/corpus/indice.csv): una riga per sezione storica o documento recente/locale; ID stabili, metadati, link alla fonte.
@@ -22,6 +26,7 @@
 - [Codifica estesa](../docs/corpus/unita-2023-2026.csv): 192 unità delle 12 sessioni nazionali 2023–2026 (64 ordinarie + 128 suppletive/straordinarie).
 - [Matrice multilabel](../docs/corpus/matrice-2023-2026.csv) e [sintesi per strato](../docs/corpus/sintesi-2023-2026.csv): frequenze con denominatori e fasi, rigenerabili con `scripts/matrice.py`.
 - [Pagina delle competenze](../docs/corpus/competenze.html) e [lettura didattica](MATRICE_COMPETENZE.md).
+- [Registro delle risoluzioni](../docs/corpus/soluzioni-2023-2026.csv): 24 riferimenti collegati agli ID delle 12 prove nazionali (due per prova), con attribuzione e stato di consultazione.
 - [Portale fonti](../docs/corpus/index.html): consultazione senza download dei dati.
 
 I PDF sono mantenuti separati dal repository; non si ripubblicano raccolte o soluzioni di terzi. Il volume Battaia–Suppa dichiara [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it); preservare il PDF integro, attribuire e non redistribuire modifiche. I testi delle prove rimandano alle fonti; nessuna licenza del progetto estesa ai materiali altrui.
@@ -67,7 +72,7 @@ Pilota (conservato per tracciabilità): 19 E, 22 M, 23 A. Estensione nazionale: 
 2. Separare i problemi in sottopunti numerati o letterati, mantenere i quesiti come unità, indicare dipendenza da altri sottopunti. Per prove precedenti al 2001 registrare struttura effettiva e non forzare l'unità moderna.
 3. Scrivere sintesi autonoma, tag multilabel e prerequisiti minimi; registrare fase E/M/A e motivazione. I tag riflettono una richiesta sostanziale, non ogni operazione incidentale.
 4. Registrare indicatori LI02 (comprendere, individuare, sviluppare, argomentare) quando esplicitamente osservabili; distinguere stima docente della complessità da riscontro empirico in classe. Verificare un campione a doppia codifica e concordare divergenze prima delle statistiche.
-5. Validare eventuale soluzione elementare alternativa o adattamento (non basta che un argomento sia noto). Separare l'esercizio originale adattato dal testo ministeriale; nessuna traccia di futura verifica nel repository, neppure in branch pubblici.
+5. Consultare gli svolgimenti pubblicati, registrarli per ID e confrontare strumenti e strategie. Validare eventuale soluzione elementare alternativa o adattamento (non basta che un argomento sia noto). Separare l'esercizio originale adattato dal testo ministeriale; nessuna traccia di futura verifica nel repository, neppure in branch pubblici.
 6. Misurare frequenze per periodo, sessione e formato omogeneo; esporre denominatori. L'analisi dei bisogni degli studenti (osservazione formativa non pubblica) decide la priorità, assieme al curricolo; evita bias di recenza e di selezione.
 
 ## Uso in quarta (proposta)
@@ -86,5 +91,6 @@ La distribuzione mensile si decide sui prerequisiti effettivi. Le attività di r
 - [x] Prima tassonomia e codifica pilota su quattro ordinarie.
 - [ ] Riscontrare lacune storiche/estero/varianti e completare deduplicazione.
 - [x] Estendere la codifica alle suppletive e straordinarie nazionali 2023–2026; matrice per anno, tipo di sessione e prova.
-- [ ] Estendere la codifica al 2015–2018, 2019 interdisciplinare separato e varianti estere; poi stratificare per epoche.
+- [x] Collegare due riferimenti risolutivi a ciascuna sessione nazionale 2023–2026, senza duplicare i materiali.
+- [ ] Estendere il registro delle risoluzioni e la codifica al 2015–2018, 2019 interdisciplinare separato e varianti estere; poi stratificare per epoche.
 - [ ] Revisione docente delle categorie e soluzioni elementari; verificare copertura curricolare prima della progettazione mensile.

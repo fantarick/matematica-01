@@ -9,6 +9,8 @@ import io
 from collections import Counter
 from html import escape
 from pathlib import Path
+from urllib.parse import urlsplit
+from datetime import date
 
 ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / 'docs' / 'corpus'
@@ -33,6 +35,21 @@ def generate():
     names = {r['code']: r['name'] for r in taxonomy}
     sources = {r['id']: r for r in read('indice.csv')}
     exams = {f'M-{y}-{s}': [r for r in units if r['exam'] == f'M-{y}-{s}'] for y in YEARS for s in SESSIONS}
+    solution_rows = read('soluzioni-2023-2026.csv')
+    solutions = {(r['exam'], r['source']): r for r in solution_rows}
+    assert len(solutions) == len(solution_rows)
+    assert set(solutions) == {(e, provider) for e in exams for provider in ('TOMASI', 'GALILEI')}
+    assert len({r['url'] for r in solution_rows}) == len(solution_rows)
+    for r in solution_rows:
+        url = urlsplit(r['url'])
+        assert url.scheme == 'https' and r['official'] == 'no'
+        assert r['authors'] and r['coverage'] and date.fromisoformat(r['checked_on'])
+        if r['source'] == 'TOMASI':
+            assert url.netloc == 'www.matematica.it' and r['format'] == 'indice_html'
+            assert r['verification'] == 'indice_consultato'
+        else:
+            assert url.netloc == 'www.galileivr.edu.it' and url.path.endswith('.pdf')
+            assert r['format'] == 'pdf' and r['verification'] == 'pdf_consultato'
     assert len(units) == 192 and len({r['id'] for r in units}) == len(units)
     assert len(pilot) == 64 and [r for r in units if r['exam'].endswith('-ORD')] == sorted(pilot, key=lambda r: (r['exam'], r['unit']))
     for exam, rows in exams.items():
@@ -79,12 +96,24 @@ def generate():
     for exam, rows in exams.items():
         phases, _ = count(rows)
         url = escape(sources[exam]['url'], quote=True)
+        t = solutions[(exam, 'TOMASI')]
+        v = solutions[(exam, 'GALILEI')]
+        tomasi_url = escape(t['url'], quote=True)
+        galilei_url = escape(v['url'], quote=True)
+        tomasi_authors = escape(t['authors'])
+        galilei_authors = escape(v['authors'])
+        solution_links = (
+            f'<p><strong>Svolgimenti esterni (dopo un tentativo autonomo):</strong> '
+            f'<a href="{tomasi_url}">Soluzioni per problemi e questionario – Tomasi</a> '
+            f'({tomasi_authors}) · '
+            f'<a href="{galilei_url}">Soluzioni in PDF – Liceo Galilei di Verona</a> '
+            f'({galilei_authors}).</p>')
         lis = ''.join(f'<li><span class="label">{r["phase"]}</span> <strong>{r["unit"]} · {escape(r["summary"])}</strong><br>'
                       f'<small>{escape(r["tags"].replace(";", " · "))}</small><br>'
                       f'{escape(r["entry"])}</li>' for r in rows)
         exam_sections.append(f'<details><summary>{exam[2:6]} · {SESSIONS[exam[-3:]]} — '
                              f'{phases["E"]} E / {phases["M"]} M / {phases["A"]} A</summary>'
-                             f'<p><a href="{url}">Consulta la traccia di riferimento (PDF esterno)</a>.</p><ol class="units">{lis}</ol></details>')
+                             f'<p><a href="{url}">Consulta la traccia di riferimento (PDF esterno)</a>.</p><ol class="units">{lis}</ol>{solution_links}</details>')
     page = f'''<!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matrice delle competenze | Matematica 01</title><meta name="description" content="Classificazione delle 12 sessioni nazionali 2023–2026 per famiglie di abilità e prerequisiti."><link rel="stylesheet" href="../style.css">
@@ -93,15 +122,15 @@ def generate():
 <main id="main"><div class="shell bodypage matrix"><p class="breadcrumbs"><a href="index.html">Corpus storico</a> / Matrice</p><div class="kicker" style="color:#006862">Ricerca didattica · 2023–2026</div><h1>Matrice delle competenze</h1>
 <p class="section-lead">192 unità tratte dalle 12 sessioni nazionali (ordinarie, suppletive e straordinarie). Una lettura disciplinare e curricolare dei quesiti e dei sottopunti, non una previsione delle tracce future.</p>
 <div class="grid"><article class="card"><span class="num">E · Elementare</span><h3>{e} unità</h3><p>Risolvibili con strumenti non infinitesimali, a prerequisiti svolti.</p></article><article class="card"><span class="num">M · Mista</span><h3>{m} unità</h3><p>Estrarre un sottocompito o validare una via alternativa.</p></article><article class="card"><span class="num">A · Analisi</span><h3>{a} unità</h3><p>Rinviare l'unità completa agli strumenti curricolari pertinenti.</p></article></div>
-<div class="actions"><a class="button" download href="unita-2023-2026.csv">Scarica le 192 unità</a><a class="button secondary" download href="matrice-2023-2026.csv">Matrice CSV</a><a class="button secondary" download href="sintesi-2023-2026.csv">Sintesi CSV</a></div>
+<div class="actions"><a class="button" download href="unita-2023-2026.csv">Scarica le 192 unità</a><a class="button secondary" download href="matrice-2023-2026.csv">Matrice CSV</a><a class="button secondary" download href="sintesi-2023-2026.csv">Sintesi CSV</a><a class="button secondary" download href="soluzioni-2023-2026.csv">Registro svolgimenti</a></div>
 <h2>Famiglie di abilità</h2><p>Presenze di ciascun tag nelle unità. Ogni unità può avere più tag: le percentuali non sommano a 100%. E, M e A indicano la fase dell'unità intera, non del singolo tag. Il denominatore complessivo è 192.</p>
 <div class="matrix-wrap" tabindex="0" role="region" aria-label="Tabella scorribile delle famiglie"><table><caption>Presenze per famiglia (ordine decrescente)</caption><thead><tr><th scope="col">Famiglia</th><th scope="col">Totale</th><th scope="col">E</th><th scope="col">M</th><th scope="col">A</th><th scope="col">Quota</th></tr></thead><tbody>{tag_rows}</tbody></table></div>
 <h2>Distribuzione per sessione e anno</h2>
 <div class="matrix-wrap" tabindex="0" role="region" aria-label="Tabella per sessione"><table><caption>Sessioni 2023–2026</caption><thead><tr><th scope="col">Sessione</th><th scope="col">N</th><th scope="col">E</th><th scope="col">M</th><th scope="col">A</th></tr></thead><tbody>{session_rows}</tbody></table></div>
 <div class="matrix-wrap" style="margin-top:1rem" tabindex="0" role="region" aria-label="Tabella per anno"><table><caption>Annate 2023–2026</caption><thead><tr><th scope="col">Anno</th><th scope="col">N</th><th scope="col">E</th><th scope="col">M</th><th scope="col">A</th></tr></thead><tbody>{year_rows}</tbody></table></div>
-<h2>Consulta le singole prove</h2><p>Espandi una sessione per leggere la sintesi di ciascuna unità, i tag e un possibile punto d'ingresso didattico, non la soluzione. Le unità E e M vanno vagliate alla luce del percorso svolto. I problemi possono contenere dati da punti precedenti da fornire se isolati.</p>
+<h2>Consulta le singole prove</h2><p>Espandi una sessione per leggere la sintesi di ciascuna unità, i tag e un possibile punto d'ingresso didattico. Dopo il tuo tentativo, consulta in fondo alla prova i riferimenti agli svolgimenti di Tomasi e del Liceo Galilei di Verona, autori identificati, non soluzioni ministeriali. Le unità E e M vanno vagliate alla luce del percorso svolto. I problemi possono contenere dati da punti precedenti da fornire se isolati.</p>
 {''.join(exam_sections)}
-<h2>Metodo e limiti</h2><div class="note">Una prima codifica ragionata, non doppia codifica indipendente né verifica completa delle soluzioni alternative. Non è rappresentativa dell'intero archivio storico o dei bisogni della classe. Non si scelgono le attività soltanto in base alle frequenze: contano il curricolo, la diagnosi e il valore di trasferimento. La geometria, il conteggio e la probabilità non vanno marginalizzati.</div>
+<h2>Metodo e limiti</h2><div class="note">Una prima codifica ragionata, non doppia codifica indipendente né verifica completa delle soluzioni alternative. Le 24 fonti risolutive sono state consultate il 2 dicembre 2026; la disponibilità online può cambiare e le risoluzioni non sono certificate da Matematica 01. Non è rappresentativa dell'intero archivio storico o dei bisogni della classe. Non si scelgono le attività soltanto in base alle frequenze: contano il curricolo, la diagnosi e il valore di trasferimento. La geometria, il conteggio e la probabilità non vanno marginalizzati.</div>
 <p><a href="https://github.com/fantarick/matematica-01/blob/main/project/MATRICE_COMPETENZE.md">Lettura didattica e prossimi passi</a> · <a href="https://github.com/fantarick/matematica-01/blob/main/project/CORPUS.md">Metodo del corpus</a> · <a href="index.html">Torna alle fonti</a>.</p></div></main>
 <footer class="footer"><div class="shell"><p><strong>Matematica 01</strong> · Iniziativa didattica personale di Riccardo Carli.</p><p><a href="https://github.com/fantarick/matematica-01">Repository e documentazione</a> · Nessuna raccolta di dati degli studenti.</p></div></footer></body></html>
 '''
