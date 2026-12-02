@@ -76,6 +76,6 @@
 .ws-mark .ws-icon{width:22px;height:22px}
 .ws-row[data-kind="svolti"] .ws-mark{background:#e8f4f2;color:#006862}
 .ws-row[data-kind="esercizi"] .ws-mark{background:#fff2e5;color:var(--ws-orange)}
-.ws-home .ws-row:first-of-type .ws-mark{background:#fff2e5;color:var(--ws-orange)}
+.ws-home .ws-toolbar+.ws-row .ws-mark{background:#fff2e5;color:var(--ws-orange)}
 @media(max-width:760px){.ws-topic-icon{width:30px;height:30px;flex-basis:30px}.ws-mark .ws-icon{width:18px;height:18px}.ws-index a{gap:7px}.ws-kind-nav a{min-height:40px}}
 @media(forced-colors:active){.ws-topic-icon,.ws-mark{border:1px solid currentColor}.ws-index a[aria-current] .ws-topic-icon{color:HighlightText;background:Highlight}}
