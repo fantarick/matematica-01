@@ -58,14 +58,26 @@
     animations.forEach(a => a.cancel()); animations.clear();
     digit.textContent = "1"; phase = 0;
     sequence.textContent = sequences[0]; sequenceIndex = 0;
-    control.disabled = reduced.matches || narrow.matches;
+    const disabled = reduced.matches || narrow.matches;
+    control.setAttribute("aria-disabled", String(disabled));
+    control.tabIndex = disabled ? -1 : 0;
     control.setAttribute("aria-pressed", String(paused));
     if (active()) {
       later(flip, delay(2000, 3000));
       later(changeSequence, delay(6000, 8000));
     }
   }
-  control.addEventListener("click", () => { paused = !paused; sync(); });
+  function toggle() {
+    if (reduced.matches || narrow.matches) return;
+    paused = !paused; sync();
+  }
+  control.addEventListener("click", toggle);
+  control.addEventListener("keydown", event => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      if (!event.repeat) toggle();
+    }
+  });
   document.addEventListener("visibilitychange", sync);
   // Safari legacy support.
   for (const media of [reduced, narrow]) {
