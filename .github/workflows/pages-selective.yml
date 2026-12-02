@@ -17,6 +17,7 @@ jobs:
       - run: node scripts/test_hero_motion.cjs
       - run: node scripts/test_study_workspace.cjs
       - run: python3 scripts/build_pages.py --output _site
+      - run: node scripts/test_workspace_browser.cjs _site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
