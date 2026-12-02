@@ -18,7 +18,7 @@
   ];
   let paused = false, phase = 0, sequenceIndex = 0, bag = [];
   const timers = new Set(), animations = new Set();
-  const active = () => !paused && !reduced.matches && !document.hidden;
+  const active = () => !paused && !reduced.matches && !narrow.matches && !document.hidden;
   const delay = (min, max) => min + Math.floor(Math.random() * (max - min + 1));
   function later(fn, ms) {
     const id = setTimeout(() => { timers.delete(id); if (active()) fn(); }, ms);
@@ -58,7 +58,7 @@
     animations.forEach(a => a.cancel()); animations.clear();
     digit.textContent = "1"; phase = 0;
     sequence.textContent = sequences[0]; sequenceIndex = 0;
-    control.hidden = reduced.matches;
+    control.disabled = reduced.matches || narrow.matches;
     control.setAttribute("aria-pressed", String(paused));
     if (active()) {
       later(flip, delay(2000, 3000));
