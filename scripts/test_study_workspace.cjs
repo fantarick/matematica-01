@@ -1,0 +1,16 @@
+const assert=require("node:assert/strict"),fs=require("node:fs"),vm=require("node:vm"),path=require("node:path");
+const read=p=>fs.readFileSync(path.join(__dirname,"..",p),"utf8");
+const html=read("docs/materiali/index.html"),catalog=JSON.parse(read("docs/materiali/catalogo.json"));
+for(const item of catalog)assert.ok(html.includes('data-catalog-id="'+item.id+'"'),item.id);
+assert.equal((html.match(/data-catalog-id="/g)||[]).length,catalog.length);
+const handlers={},form={hidden:true,addEventListener:(k,f)=>handlers[k]=f};
+const q={value:""},topic={value:"",options:[{value:""},{value:"funzioni"},{value:"analisi"}]},kind={value:"",options:[{value:""},{value:"esercizi"},{value:"svolti"},{value:"formulari"}]};
+const rows=[{dataset:{kind:"esercizi",topics:"algebra funzioni"},textContent:"Parabola e proprietà"},{dataset:{kind:"svolti",topics:"funzioni"},textContent:"Parabola"}];
+const count={},empty={};
+const nodes={"#ws-filters":form,"#ws-query":q,"#ws-topic":topic,"#ws-kind":kind,"#ws-count":count,"#ws-empty":empty};
+vm.runInNewContext(read("docs/workspace-filter.js"),{document:{querySelector:s=>nodes[s],querySelectorAll:s=>s==="[data-kind][data-topics]"?rows:[]},URLSearchParams,location:{search:"?argomento=funzioni&tipo=esercizi&q=proprieta"}});
+assert.equal(form.hidden,false);assert.equal(rows[0].hidden,false);assert.equal(rows[1].hidden,true);
+kind.value="formulari";handlers.change();assert.equal(empty.hidden,false);
+handlers.reset({preventDefault(){}});assert.ok(rows.every(r=>!r.hidden));assert.equal(count.textContent,"2 risorse");
+topic.value="analisi";handlers.change();assert.ok(rows.every(r=>r.hidden));
+console.log("OK workspace: catalog alignment, combined filters, query presets, reset and empty states.");
