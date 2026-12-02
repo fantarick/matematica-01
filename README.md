@@ -6,7 +6,7 @@ Percorsi di consolidamento e sviluppo delle competenze matematiche dal liceo sci
 
 Matematica 01 è un'iniziativa didattica personale di Riccardo Carli. L'obiettivo è sviluppare padronanza algebrica, pensiero funzionale, rigore logico, astrazione e autonomia nella risoluzione dei problemi. Il livello di competenza della seconda prova del liceo scientifico costituisce un riferimento; la prosecuzione degli studi, anche in Analisi Matematica I, rappresenta l'orizzonte formativo. I contenuti rispettano i prerequisiti acquisiti e non anticipano la programmazione curricolare.
 
-- [Portale didattico](https://fantarick.github.io/matematica-01/) · [versione corrente prima della migrazione](https://fantarick.github.io/matematica-01/docs/) · [sorgente](docs/index.html)
+- [Portale didattico](https://fantarick.github.io/matematica-01/) · [sorgente](docs/index.html)
 - [Metodo e finalità](project/METODOLOGIA.md)
 - [Traiettoria 2026–2028](project/ROADMAP.md)
 - [Corpus storico delle tracce e tassonomia](project/CORPUS.md)
@@ -26,10 +26,10 @@ Matematica 01 è un'iniziativa didattica personale di Riccardo Carli. L'obiettiv
 
 Il progetto è in fase pilota. Non costituisce un'adozione istituzionale né un corso universitario. Non raccoglie dati degli studenti. Le prove non somministrate restano fuori dal repository, anche nei branch e nelle pull request.
 
-Per validare il sito: `python3 scripts/check.py`. Per l'anteprima locale: `python3 -m http.server 8000 --directory docs`.
+Per validare il sito eseguire `python3 scripts/build_pages.py`. Per esaminare l'artefatto locale, eseguire `python3 scripts/build_pages.py --output _site` verso una cartella nuova.
 
 I materiali sono consultabili pubblicamente; la licenza per ulteriori riusi e redistribuzioni va definita e indicata per ogni materiale. Nessun contenuto di terzi viene incorporato senza verifica del diritto di pubblicazione.
 
 ## Pubblicazione Pages
 
-La migrazione selettiva è descritta in [QA e deploy](project/QA_PAGES.md). Non cambiare la sorgente fino a quando il workflow di validazione non è verde. La versione attuale continua a funzionare via `/docs/`.
+GitHub Actions pubblica le modifiche a `main` dopo la validazione del sito e la verifica del commit corrente. Il portale si apre alla radice di [GitHub Pages](https://fantarick.github.io/matematica-01/) e gli URL storici sotto `/docs/` restano compatibili. Il [rapporto di stabilizzazione](project/QA_RELEASE_1.0.0.md) documenta il collaudo. Il [runbook di pubblicazione](project/QA_PAGES.md) descrive build, deploy e rollback.
