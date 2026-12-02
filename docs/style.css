@@ -62,3 +62,20 @@
 @media(max-width:760px){.ws-layout,.ws-research{grid-template-columns:minmax(0,1fr)}.ws-index{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.ws-index>.ws-eyebrow,.ws-index>.ws-all,.ws-index-divider{grid-column:1/-1}.ws-heading{align-items:flex-start;flex-direction:column;gap:10px}.ws-home{padding-block:28px}.ws-toolbar,.ws-row{padding:15px}.ws-row{grid-template-columns:32px minmax(0,1fr);gap:9px}.ws-mark{width:30px;height:30px;font-size:.85rem}}
 @media(max-width:420px){.ws-index{grid-template-columns:minmax(0,1fr)}.ws-filter-grid{grid-template-columns:minmax(0,1fr)}.ws-home-search>div{flex-wrap:wrap}.ws-home-search button{width:100%}}
 @media print{.ws-index,.ws-toolbar{display:none!important}.ws-layout{display:block}}
+
+/* Consistent icon grammar for the workspace only: no webfonts or external SVG. */
+.ws-icon{display:inline-block;width:19px;height:19px;flex:0 0 auto;vertical-align:-.2em;color:inherit}
+.ws-symbol{font-family:Cambria,Georgia,"Times New Roman",serif;font-size:1.28rem;font-weight:600;line-height:1;display:block}
+.ws-topic-icon{flex:0 0 34px;width:34px;height:34px;display:grid;place-items:center;background:#e8f4f2;color:#006862;border-radius:8px}
+.ws-index a[data-topic-link]>span:last-child{min-width:0;overflow-wrap:anywhere}
+.ws-index a[data-topic-link]{min-height:54px}
+.ws-index a[aria-current] .ws-topic-icon{background:#007b78;color:#fff}
+.ws-index a.ws-all{justify-content:flex-start}.ws-index a.ws-all>span:last-child{margin-left:auto}
+.ws-kind-nav a,.ws-primary,.ws-result-bar button,.ws-inline-links a,.ws-research a{display:inline-flex;align-items:center;gap:6px}
+.ws-kind-nav a .ws-icon,.ws-result-bar button .ws-icon,.ws-inline-links .ws-icon,.ws-research .ws-icon{width:16px;height:16px}
+.ws-mark .ws-icon{width:22px;height:22px}
+.ws-row[data-kind="svolti"] .ws-mark{background:#e8f4f2;color:#006862}
+.ws-row[data-kind="esercizi"] .ws-mark{background:#fff2e5;color:var(--ws-orange)}
+.ws-home .ws-row:first-of-type .ws-mark{background:#fff2e5;color:var(--ws-orange)}
+@media(max-width:760px){.ws-topic-icon{width:30px;height:30px;flex-basis:30px}.ws-mark .ws-icon{width:18px;height:18px}.ws-index a{gap:7px}.ws-kind-nav a{min-height:40px}}
+@media(forced-colors:active){.ws-topic-icon,.ws-mark{border:1px solid currentColor}.ws-index a[aria-current] .ws-topic-icon{color:HighlightText;background:Highlight}}
