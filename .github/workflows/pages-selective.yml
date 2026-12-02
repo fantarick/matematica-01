@@ -14,6 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: node scripts/test_hero_motion.cjs
       - run: python3 scripts/build_pages.py --output _site
       - uses: actions/upload-pages-artifact@v3
         with:
