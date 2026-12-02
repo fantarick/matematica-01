@@ -24,3 +24,8 @@ Revisione periodica sulla base delle difficoltà emerse e del programma realment
 - [ ] Aggiungere prove effettivamente somministrate quando autorizzate.
 - [ ] Rivedere al termine della quarta e all'avvio della quinta.
 - [ ] Collegare il progetto alla sezione Didattica del sito personale in una fase successiva.
+
+## Collaudo e stabilizzazione del portale
+
+- [x] Baseline del 2 dicembre 2026: 56 casi, 39 PASS, 12 FAIL, 5 NV; nessun P0, un P1.
+- [ ] Migrazione Pages selettiva, verifica canonici e URL storici, correzioni accessibilità e regressione live ([piano QA](QA_PAGES.md)).
