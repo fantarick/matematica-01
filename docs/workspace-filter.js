@@ -20,6 +20,14 @@
     for(const link of document.querySelectorAll("[data-topic-link],[data-kind-link]")){
       const active=link.dataset.topicLink===topic.value||link.dataset.kindLink===kind.value;
       if(active)link.setAttribute("aria-current","true");else link.removeAttribute("aria-current");
+      // Preserve the other criteria when moving through the sidebar or resource tabs.
+      const target=new URL(link.href,location.href);
+      const nextTopic=link.dataset.topicLink ?? topic.value;
+      const nextKind=link.dataset.kindLink ?? kind.value;
+      for(const [key,value] of [["argomento",nextTopic],["tipo",nextKind],["q",q.value.trim()]]){
+        if(value)target.searchParams.set(key,value);else target.searchParams.delete(key);
+      }
+      link.href=target.href;
     }
   }
   form.addEventListener("input",filter);form.addEventListener("change",filter);
