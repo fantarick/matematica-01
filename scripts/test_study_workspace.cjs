@@ -14,3 +14,15 @@ kind.value="formulari";handlers.change();assert.equal(empty.hidden,false);
 handlers.reset({preventDefault(){}});assert.ok(rows.every(r=>!r.hidden));assert.equal(count.textContent,"2 risorse");
 topic.value="analisi";handlers.change();assert.ok(rows.every(r=>r.hidden));
 console.log("OK workspace: catalog alignment, combined filters, query presets, reset and empty states.");
+
+// Iconography must not replace accessible text or break the sidebar selector.
+for(const page of [html,read("docs/index.html")]){
+  assert.match(page,/class="ws-index" aria-label="Indice degli argomenti"/);
+  assert.equal((page.match(/class="ws-topic-icon"/g)||[]).length,6);
+  for(const [kind,icon] of Object.entries({esercizi:"pencil",svolti:"check",formulari:"formula",metodi:"route",lezioni:"book"})){
+    assert.ok(page.includes('data-kind-link="'+kind+'"><svg class="ws-icon" data-icon="'+icon+'" aria-hidden="true"'),kind);
+  }
+  assert.ok(!page.includes('class="workspace-index"'));
+}
+assert.match(read("docs/style.css"),/\.ws-index\{/);
+console.log("OK workspace: consistent icons, accessible labels and sidebar selector.");
